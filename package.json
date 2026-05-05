@@ -20,6 +20,9 @@
     "@types/react-dom": "18.0.9",
     "typescript": "4.4.2"
   },
+  "resolutions": {
+    "underscore": "1.13.8"
+  },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
